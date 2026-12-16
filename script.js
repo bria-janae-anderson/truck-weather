@@ -1,4 +1,4 @@
-const url = "https://api.open-meteo.com/v1/forecast?latitude=29.95465&longitude=-90.07507&hourly=temperature_2m,wind_speed_10m&current=temperature_2m&temperature_unit=fahrenheit";
+const url = "https://api.open-meteo.com/v1/forecast?latitude=29.95465&longitude=-90.07507&hourly=temperature_2m,wind_speed_10m&current=temperature_2m,wind_speed_10m&temperature_unit=fahrenheit&timezone=auto";
 const button = document.getElementById("check-btn");
 const weatherArea = document.getElementById("weather");
 
